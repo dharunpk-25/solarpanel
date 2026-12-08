@@ -31,9 +31,14 @@ The Arduino compares the light on the two LDRs and rotates the servo toward the 
 2. Open `solar_tracker.ino` in the Arduino IDE.
 3. Select your board and port, then upload.
 4. If the panel turns away from the light, set `DIRECTION = -1`.
-
 ## Applications
 - Solar charging systems
 - Solar street lighting
 - Agricultural solar systems
 - Renewable energy demonstrations
+![ image alt ] ( https://github.com/dharunpk-25/solarpanel/blob/ce7a8876720c0ba1efbde1c79f3a99d656840ba5/WhatsApp%20Image%202026-12-08%20at%206.49.32%20PM.jpeg)
+
+
+
+
+

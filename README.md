@@ -37,7 +37,7 @@ The Arduino compares the light on the two LDRs and rotates the servo toward the 
 - Agricultural solar systems
 - Renewable energy demonstrations
 
-![ image alt ] ( https://github.com/dharunpk-25/solarpanel/blob/ce7a8876720c0ba1efbde1c79f3a99d656840ba5/WhatsApp%20Image%202026-12-08%20at%206.49.32%20PM.jpeg)
+![Alt text](![Alt text]()
 
 
 

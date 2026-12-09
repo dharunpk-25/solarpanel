@@ -72,7 +72,8 @@ Sunlight → LDR Sensors → Arduino → Servo Motor → Panel Faces Brighter Si
 - Wireless data logging
 
 ## 👨‍💻 Author
-**Your Name**
+**DHARUN P K **
+---
 ECE Student | Electronics & Communication Engineering 
 ---
 ![Alt text description](https://github.com/dharunpk-25/solarpanel/blob/a5ca0ae2216a62bf261149ab69fe69733eb9633d/WhatsApp%20Image%202026-12-08%20at%206.49.32%20PM.jpeg)

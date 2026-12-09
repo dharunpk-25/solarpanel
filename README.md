@@ -74,8 +74,7 @@ Sunlight → LDR Sensors → Arduino → Servo Motor → Panel Faces Brighter Si
 ## 👨‍💻 Author
 **Your Name**
 ECE Student | Electronics & Communication Engineering
+![Alt text description]()
 
-
----
 
 <p align="center">⭐ If you like this project, give it a star! ⭐</p>
